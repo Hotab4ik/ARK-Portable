@@ -74,9 +74,7 @@
 
 **ARK Portable** is an unofficial Windows launcher for ASADedicatedManager 3.8.2.5. If the **Updates** panel shows “Steam last public update: not checked yet” or flags an up-to-date map, launch the manager through ARK Portable. It queries SteamCMD for the public server build. You keep using your existing maps and settings.
 
-![Updates panel showing the error before launching ARK Portable](https://raw.githubusercontent.com/Hotab4ik/ARK-Portable/main/update-error.png)
-
-*The red message reads “Error. Please check the logs.” The text beside it says “Steam last public update: not checked yet.” This message alone does not identify the cause.*
+![Updates panel showing Error read the logs and Steam last public update: not checked yet](https://raw.githubusercontent.com/Hotab4ik/ARK-Portable/main/update-error-en.png)
 
 > **Before you start:** ARK Portable temporarily changes the update URL in the manager executable. The manager still controls game updates and automatic server starts. SteamCMD download failures such as 0x6 require separate troubleshooting.
 
